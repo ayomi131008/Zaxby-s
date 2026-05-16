@@ -1,0 +1,8 @@
+{
+  "name": "Zaxby's - Finger Lickin' Chicken",
+  "description": "A high-converting, modern website for Zaxby's, featuring their signature Chicken Fingerz, Zalads, and the legendary Zax Sauce.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

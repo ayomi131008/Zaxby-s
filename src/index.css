@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Oswald", sans-serif;
+  
+  --color-zax-red: #CC0000;
+  --color-zax-black: #1a1a1a;
+  --color-zax-gold: #FFD700;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
